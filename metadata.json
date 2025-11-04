@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 3D Chess",
+  "description": "An interactive 3D chess application built with React and Three.js, featuring a futuristic design, smooth animations, and multiple gameplay modes including Player vs. Player and Player vs. AI.",
+  "requestFramePermissions": []
+}
